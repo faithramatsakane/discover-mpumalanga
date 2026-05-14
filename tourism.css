@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+body { margin: 0; background-color: lightpink; }
+
+/* Header */
+header {
+  background-color: #f1f1f1;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation */
+nav {
+  overflow: hidden;
+  background-color: #333;
+  display: flex;
+  justify-content: space-evenly;
+}
+nav a {
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+nav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Layout */
+main {
+  display: flex;
+  flex-wrap: wrap;
+}
+aside, section {
+  padding: 10px;
+}
+aside {
+  flex: 1;
+}
+section {
+  flex: 2;
+  text-align: center;
+}
+section p {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  aside, section {
+    flex: 100%;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #f3f389;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Images */
+img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+/* Population Table */
+.population-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: yellow; /* replaces bgcolor="yellow" */
+}
+
+.population-table th,
+.population-table td {
+  border: 1px solid black; /* replaces border="1" */
+  text-align: center;      /* replaces inline style */
+  padding: 8px;
+}
+
+/* Seasons Table */
+.seasons-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: lime; /* replaces bgcolor="lime" */
+}
+
+.seasons-table th,
+.seasons-table td {
+  border: 1px solid black;
+  text-align: center;
+  padding: 8px;
+}

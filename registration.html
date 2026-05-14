@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Mpumalanga Tourism</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="tourism.css">
+</head>
+
+<body>
+  <header>
+    <h2>Registration</h2>
+    <p>Register with us and be in our database</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="home.html">Home and Gallery</a></li>
+      <li><a href="population.html">Population and Climate</a></li>
+      <li><a href="contactus.html">Contact Us</a></li>
+      <li><a href="registration.html">Registration</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <aside>
+      <h3>What to expect:</h3>
+      <ul>
+        <li>God's Window</li>
+        <li>Lisbon Falls</li>
+        <li>Mountains</li>
+        <li>Blyde Canyon</li>
+      </ul>
+    </aside>
+
+    <section>
+      <h3>Registration Form</h3>
+      <form>
+        <fieldset>
+          <legend>Fill in the gaps below:</legend>
+
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" maxlength="40"><br><br>
+
+          <label for="surname">Surname:</label>
+          <input type="text" id="surname" name="surname" maxlength="40"><br><br>
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" maxlength="40"><br><br>
+
+          <span>Gender:</span>
+          <input type="radio" id="male" name="gender" value="Male">
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="Female">
+          <label for="female">Female</label><br><br>
+
+          <label for="address">Address:</label>
+          <textarea id="address" name="address" cols="20" rows="5"></textarea><br><br>
+
+          <label for="menu">Menu:</label>
+          <select id="menu" name="menu">
+            <option value="choose-any">Choose Any</option>
+            <option value="english-food">English Dish</option>
+            <option value="chinese-food">Chinese Dish</option>
+            <option value="traditional-food">Traditional Dish</option>
+            <option value="homecooked">Home Cooked Dish</option>
+            <option value="seafood">Sea Dish</option>
+            <option value="indian-food">Indian Dish</option>
+          </select><br><br>
+
+          <label for="brochure">Do you want a brochure?</label>
+          <input type="checkbox" id="brochure" name="brochure"><br><br>
+
+          <label for="kids">Do you have kids?</label>
+          <input type="checkbox" id="kids" name="kids"><br><br>
+
+          <label for="addinfo">Additional Info:</label>
+          <textarea id="addinfo" name="addinfo" cols="20" rows="5"></textarea><br><br>
+
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <aside>
+      <h3>What to bring:</h3>
+      <ol>
+        <li>Umbrellas</li>
+        <li>Raincoats</li>
+        <li>Sunglasses</li>
+        <li>Sunhats</li>
+      </ol>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; Mpumalanga Tourism</p>
+  </footer>
+</body>
+</html>
